@@ -1,0 +1,15 @@
+:root { --navy:#07152d; --panel:#0c2244; --blue:#287cff; --cyan:#4ee7f2; --ink:#eaf3ff; --muted:#a9bdd8; }
+.stApp { background: radial-gradient(circle at top right, #123b70 0, var(--navy) 43%, #041023 100%); color:var(--ink); }
+[data-testid="stSidebar"] { background:#06152c; }
+h1, h2, h3 { color:var(--ink) !important; }
+.hero { border:1px solid #2568a8; background:linear-gradient(120deg,rgba(20,80,150,.55),rgba(9,30,62,.7)); border-radius:18px; padding:25px 28px; margin:4px 0 22px; }
+.eyebrow { color:var(--cyan); font-weight:700; font-size:.82rem; letter-spacing:.13em; }
+.hero h1 { margin:.15rem 0; font-size:2.25rem; }
+.hero p, .muted { color:var(--muted); }
+.workflow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:16px 0; }
+.step { border:1px solid #287cff; color:#dcecff; background:#0a2854; border-radius:8px; padding:8px 12px; font-size:.8rem; font-weight:600; }
+.arrow { color:var(--cyan); font-size:1.25rem; }
+.info-card { background:rgba(12,34,68,.88); border:1px solid #1d5088; border-radius:13px; padding:16px; min-height:130px; }
+.info-card h4 { margin:0 0 8px; color:var(--cyan); }
+.source-card { border-left:4px solid var(--cyan); background:#0b2549; padding:13px 16px; border-radius:0 10px 10px 0; margin:9px 0; }
+.stButton > button { background:linear-gradient(90deg,#176be6,#20b9d5); border:0; color:white; font-weight:650; }
